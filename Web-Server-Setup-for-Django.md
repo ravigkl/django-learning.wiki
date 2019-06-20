@@ -14,3 +14,5 @@ If we want to run our application by using apache server rather than built-in de
 
 
 Refer: https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-apache-and-mod_wsgi-on-ubuntu-14-04
+
+In manage.py edit first to replace python with python3
