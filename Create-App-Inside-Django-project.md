@@ -83,7 +83,7 @@ Initially, all the files are empty, no code is available but we can use these to
 
 To run this application, we need to make some significant changes which display hello world message on the browser.
 
-Open views.py file in any text editor and write the given code to it and do the same for urls.py file too.
+Open views.py file from myapp in any text editor and write the given code to it and do the same for urls.py from root project myproject too.
 
 `// views.py`
 
@@ -95,7 +95,7 @@ Open views.py file in any text editor and write the given code to it and do the 
 `def hello(request):  `
     `return HttpResponse("<h2>Hello, Welcome to Django!</h2>")  `
 
-`// urls.py`
+`// urls.py` found in myproject deep inside folder
 
 `from django.contrib import admin  `
 `from django.urls import path  `
